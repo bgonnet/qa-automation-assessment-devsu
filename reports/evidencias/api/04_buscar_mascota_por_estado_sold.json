@@ -1,0 +1,2400 @@
+{
+  "step": "Consultar la mascota modificada por estado",
+  "request": {
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/pet/findByStatus?status=sold",
+    "headers": {
+      "Accept": "application/json",
+      "Content-Type": "application/json"
+    },
+    "payload_or_parameters": {
+      "status": "sold"
+    }
+  },
+  "response": {
+    "http_status": 200,
+    "elapsed_ms": 181.03,
+    "body": [
+      {
+        "id": 1797980151,
+        "category": {
+          "id": 1797980151,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797980151,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797980308,
+        "category": {
+          "id": 1797980308,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797980308,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797980382,
+        "category": {
+          "id": 1797980382,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797980382,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 998,
+        "category": {
+          "id": 5,
+          "name": "cat"
+        },
+        "name": "Murzik",
+        "photoUrls": [
+          "https://ru.freepik.com/photos/%D0%BA%D0%BE%D1%88%D0%BA%D0%B8"
+        ],
+        "tags": [
+          {
+            "id": 1,
+            "name": "sweet"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 36872199,
+        "category": {
+          "id": 87131763,
+          "name": "consectetur"
+        },
+        "name": "doggie",
+        "photoUrls": [
+          "officia",
+          "fugiat Duis sint"
+        ],
+        "tags": [
+          {
+            "id": -32111804,
+            "name": "sit consectetur"
+          },
+          {
+            "id": -4313164,
+            "name": "consectetur nulla laborum id"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 49199499,
+        "category": {
+          "id": 20305865,
+          "name": "et cupidatat nisi incididunt"
+        },
+        "name": "doggie",
+        "photoUrls": [
+          "sunt esse consequat",
+          "Ut nostrud anim adipisicing"
+        ],
+        "tags": [
+          {
+            "id": 33995919,
+            "name": "tempor non nostrud"
+          },
+          {
+            "id": -54707686,
+            "name": "qui pariatur"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 50,
+        "category": {
+          "id": 2,
+          "name": "dog_category50"
+        },
+        "name": "dognamesold",
+        "photoUrls": [
+          "string"
+        ],
+        "tags": [
+          {
+            "id": 51,
+            "name": "dognamesold"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797980694,
+        "category": {
+          "id": 1797980694,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797980694,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797980921,
+        "category": {
+          "id": 1797980921,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797980921,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981334,
+        "category": {
+          "id": 1797981334,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981334,
+            "name": "blank"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981302,
+        "category": {
+          "id": 1797981302,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981302,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981335,
+        "category": {
+          "id": 1797981335,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981335,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981337,
+        "category": {
+          "id": 1797981337,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981337,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981340,
+        "category": {
+          "id": 1797981340,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981340,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981341,
+        "category": {
+          "id": 1797981341,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981341,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797981342,
+        "category": {
+          "id": 1797981342,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797981342,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982232,
+        "category": {
+          "id": 1797982232,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982232,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982234,
+        "category": {
+          "id": 1797982234,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982234,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982237,
+        "category": {
+          "id": 1797982237,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982237,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982238,
+        "category": {
+          "id": 1797982238,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982238,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982239,
+        "category": {
+          "id": 1797982239,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982239,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982573,
+        "category": {
+          "id": 1797982573,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982573,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982574,
+        "category": {
+          "id": 1797982574,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982574,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982578,
+        "category": {
+          "id": 1797982578,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982578,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982579,
+        "category": {
+          "id": 1797982579,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982579,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982580,
+        "category": {
+          "id": 1797982580,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982580,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982709,
+        "category": {
+          "id": 1797982709,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982709,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982710,
+        "category": {
+          "id": 1797982710,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982710,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982713,
+        "category": {
+          "id": 1797982713,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982713,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982715,
+        "category": {
+          "id": 1797982715,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982715,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982716,
+        "category": {
+          "id": 1797982716,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982716,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982919,
+        "category": {
+          "id": 1797982919,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982919,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982920,
+        "category": {
+          "id": 1797982920,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982920,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982924,
+        "category": {
+          "id": 1797982924,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982924,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982925,
+        "category": {
+          "id": 1797982925,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982925,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797982926,
+        "category": {
+          "id": 1797982926,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797982926,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983034,
+        "category": {
+          "id": 1797983034,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983034,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983036,
+        "category": {
+          "id": 1797983036,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983036,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983039,
+        "category": {
+          "id": 1797983039,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983039,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983040,
+        "category": {
+          "id": 1797983040,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983040,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983041,
+        "category": {
+          "id": 1797983041,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983041,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 113,
+        "name": "Max",
+        "photoUrls": [],
+        "tags": [],
+        "status": "sold"
+      },
+      {
+        "id": 1797983201,
+        "category": {
+          "id": 1797983201,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983201,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983202,
+        "category": {
+          "id": 1797983202,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983202,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983206,
+        "category": {
+          "id": 1797983206,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983206,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983207,
+        "category": {
+          "id": 1797983207,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983207,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983208,
+        "category": {
+          "id": 1797983208,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983208,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983243,
+        "category": {
+          "id": 1797983243,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983243,
+            "name": "blank"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983246,
+        "category": {
+          "id": 1797983246,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983246,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983253,
+        "category": {
+          "id": 1797983253,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983253,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983256,
+        "category": {
+          "id": 1797983256,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983256,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983275,
+        "category": {
+          "id": 1797983275,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983275,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983276,
+        "category": {
+          "id": 1797983276,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983276,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983279,
+        "category": {
+          "id": 1797983279,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983279,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983281,
+        "category": {
+          "id": 1797983281,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983281,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983282,
+        "category": {
+          "id": 1797983282,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983282,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983456,
+        "category": {
+          "id": 1797983456,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983456,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983457,
+        "category": {
+          "id": 1797983457,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983457,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983460,
+        "category": {
+          "id": 1797983460,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983460,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983462,
+        "category": {
+          "id": 1797983462,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983462,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983463,
+        "category": {
+          "id": 1797983463,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983463,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983485,
+        "category": {
+          "id": 1797983485,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983485,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983486,
+        "category": {
+          "id": 1797983486,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983486,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983490,
+        "category": {
+          "id": 1797983490,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983490,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983491,
+        "category": {
+          "id": 1797983491,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983491,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983492,
+        "category": {
+          "id": 1797983492,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983492,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983610,
+        "category": {
+          "id": 1797983610,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983610,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983612,
+        "category": {
+          "id": 1797983612,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983612,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983615,
+        "category": {
+          "id": 1797983615,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983615,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983616,
+        "category": {
+          "id": 1797983616,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983616,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983617,
+        "category": {
+          "id": 1797983617,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983617,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983670,
+        "category": {
+          "id": 1797983670,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983670,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983671,
+        "category": {
+          "id": 1797983671,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983671,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983674,
+        "category": {
+          "id": 1797983674,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983674,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983676,
+        "category": {
+          "id": 1797983676,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983676,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983677,
+        "category": {
+          "id": 1797983677,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983677,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983712,
+        "category": {
+          "id": 1797983712,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983712,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983713,
+        "category": {
+          "id": 1797983713,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983713,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983717,
+        "category": {
+          "id": 1797983717,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983717,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983718,
+        "category": {
+          "id": 1797983718,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983718,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983719,
+        "category": {
+          "id": 1797983719,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983719,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983727,
+        "category": {
+          "id": 1797983727,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983727,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983728,
+        "category": {
+          "id": 1797983728,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983728,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983732,
+        "category": {
+          "id": 1797983732,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983732,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983733,
+        "category": {
+          "id": 1797983733,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983733,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983734,
+        "category": {
+          "id": 1797983734,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983734,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983783,
+        "category": {
+          "id": 1797983783,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983783,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983784,
+        "category": {
+          "id": 1797983784,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983784,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983787,
+        "category": {
+          "id": 1797983787,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983787,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983789,
+        "category": {
+          "id": 1797983789,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983789,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983790,
+        "category": {
+          "id": 1797983790,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983790,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983799,
+        "category": {
+          "id": 1797983799,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983799,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983800,
+        "category": {
+          "id": 1797983800,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983800,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983803,
+        "category": {
+          "id": 1797983803,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983803,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983805,
+        "category": {
+          "id": 1797983805,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983805,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797983806,
+        "category": {
+          "id": 1797983806,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797983806,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984240,
+        "category": {
+          "id": 1797984240,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984240,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984241,
+        "category": {
+          "id": 1797984241,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984241,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984245,
+        "category": {
+          "id": 1797984245,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984245,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984246,
+        "category": {
+          "id": 1797984246,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984246,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984247,
+        "category": {
+          "id": 1797984247,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984247,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984927,
+        "category": {
+          "id": 1797984927,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984927,
+            "name": "blank"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984928,
+        "category": {
+          "id": 1797984928,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984928,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984929,
+        "category": {
+          "id": 1797984929,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984929,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984933,
+        "category": {
+          "id": 1797984933,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984933,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984934,
+        "category": {
+          "id": 1797984934,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984934,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797984935,
+        "category": {
+          "id": 1797984935,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797984935,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797985782,
+        "category": {
+          "id": 1797985782,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797985782,
+            "name": "blank"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797985785,
+        "category": {
+          "id": 1797985785,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797985785,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797985792,
+        "category": {
+          "id": 1797985792,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797985792,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797985796,
+        "category": {
+          "id": 1797985796,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797985796,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986171,
+        "category": {
+          "id": 1797986171,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986171,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986173,
+        "category": {
+          "id": 1797986173,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986173,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986176,
+        "category": {
+          "id": 1797986176,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986176,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986177,
+        "category": {
+          "id": 1797986177,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986177,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986178,
+        "category": {
+          "id": 1797986178,
+          "name": "dog"
+        },
+        "name": "hello kity with updated",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986178,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986466,
+        "category": {
+          "id": 1797986466,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986466,
+            "name": "blank"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986469,
+        "category": {
+          "id": 1797986469,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986469,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986477,
+        "category": {
+          "id": 1797986477,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986477,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1797986480,
+        "category": {
+          "id": 1797986480,
+          "name": "dog"
+        },
+        "name": "hello kity",
+        "photoUrls": [
+          "http://foo.bar.com/1",
+          "http://foo.bar.com/2"
+        ],
+        "tags": [
+          {
+            "id": 1797986480,
+            "name": "swagger-codegen-python-pet-tag"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1488148814882121,
+        "category": {
+          "id": 0,
+          "name": "string"
+        },
+        "name": "JACK",
+        "photoUrls": [
+          "string"
+        ],
+        "tags": [
+          {
+            "id": 0,
+            "name": "perro"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1488148814882126,
+        "category": {
+          "id": 0,
+          "name": "string"
+        },
+        "name": "JACK",
+        "photoUrls": [
+          "string"
+        ],
+        "tags": [
+          {
+            "id": 0,
+            "name": "perro"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 947213586,
+        "name": "Kovac Rex",
+        "photoUrls": [],
+        "tags": [],
+        "status": "sold"
+      },
+      {
+        "id": 1488148814882188,
+        "category": {
+          "id": 0,
+          "name": "string"
+        },
+        "name": "JACK",
+        "photoUrls": [
+          "string"
+        ],
+        "tags": [
+          {
+            "id": 0,
+            "name": "perro"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1488148814882197,
+        "category": {
+          "id": 0,
+          "name": "string"
+        },
+        "name": "JACK",
+        "photoUrls": [
+          "string"
+        ],
+        "tags": [
+          {
+            "id": 0,
+            "name": "perro"
+          }
+        ],
+        "status": "sold"
+      },
+      {
+        "id": 1422588094,
+        "category": {
+          "id": 1,
+          "name": "test-category"
+        },
+        "name": "qa-pet-sold-1422588094",
+        "photoUrls": [
+          "https://example.com/qa-pet.png"
+        ],
+        "tags": [
+          {
+            "id": 1,
+            "name": "qa-automation"
+          }
+        ],
+        "status": "sold"
+      }
+    ]
+  },
+  "assertions": [
+    "HTTP 200",
+    "La respuesta es un arreglo JSON",
+    "La lista contiene el ID 1422588094",
+    "El registro coincidente tiene name=qa-pet-sold-1422588094",
+    "El registro coincidente tiene status=sold"
+  ],
+  "validation_status": "VALIDADO",
+  "error_detail": null
+}

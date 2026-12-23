@@ -1,0 +1,59 @@
+{
+  "step": "Actualizar nombre y estado a sold",
+  "request": {
+    "method": "PUT",
+    "url": "https://petstore.swagger.io/v2/pet",
+    "headers": {
+      "Accept": "application/json",
+      "Content-Type": "application/json"
+    },
+    "payload_or_parameters": {
+      "id": 1422588094,
+      "category": {
+        "id": 1,
+        "name": "test-category"
+      },
+      "name": "qa-pet-sold-1422588094",
+      "photoUrls": [
+        "https://example.com/qa-pet.png"
+      ],
+      "tags": [
+        {
+          "id": 1,
+          "name": "qa-automation"
+        }
+      ],
+      "status": "sold"
+    }
+  },
+  "response": {
+    "http_status": 200,
+    "elapsed_ms": 94.26,
+    "body": {
+      "id": 1422588094,
+      "category": {
+        "id": 1,
+        "name": "test-category"
+      },
+      "name": "qa-pet-sold-1422588094",
+      "photoUrls": [
+        "https://example.com/qa-pet.png"
+      ],
+      "tags": [
+        {
+          "id": 1,
+          "name": "qa-automation"
+        }
+      ],
+      "status": "sold"
+    }
+  },
+  "assertions": [
+    "HTTP 200",
+    "response.id == 1422588094",
+    "response.name == qa-pet-sold-1422588094",
+    "response.status == sold"
+  ],
+  "validation_status": "VALIDADO",
+  "error_detail": null
+}

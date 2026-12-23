@@ -1,0 +1,152 @@
+CONCLUSIONES Y HALLAZGOS – EVALUACIÓN TÉCNICA QA – Bruno Gonnet
+=================================================
+
+1. RESUMEN DE RESULTADOS
+------------------------
+El informe HTML incluido registra dos casos de prueba aprobados: uno E2E y uno API,
+sin fallos ni pruebas omitidas. La duración total registrada fue de aproximadamente
+18 segundos: 16 segundos para el caso E2E y 2 segundos para el caso API. Estos tiempos
+corresponden a una ejecución puntual contra servicios públicos y no representan una
+medición de rendimiento ni un compromiso de disponibilidad.
+
+El video WebM incluido tiene una duración aproximada de 14 segundos y una resolución
+de 1280 x 720. La grabación muestra la portada del ejercicio, el inicio de sesión, el
+catálogo con los dos productos, el checkout y la confirmación "Thank you for your order!".
+
+2. HALLAZGOS – AUTOMATIZACIÓN E2E SAUCEDEMO (OPCIÓN 2)
+-----------------------------------------------------
+El flujo automatiza el recorrido de compra solicitado:
+
+- Acceso con standard_user y secret_sauce.
+- Adición de Sauce Labs Backpack y Sauce Labs Bike Light.
+- Validación del contador del carrito y de los dos productos agregados.
+- Completar nombre, apellido y código postal.
+- Verificación del resumen de checkout con dos artículos.
+- Finalización de la compra y validación del mensaje "Thank you for your order!" y del
+  texto de despacho.
+
+La implementación utiliza Page Object Model. Las clases LoginPage, InventoryPage,
+CartPage y CheckoutPage concentran los selectores y las acciones de cada pantalla,
+mientras que el test principal organiza el recorrido y sus verificaciones. Esta
+separación mantiene las interacciones de interfaz fuera de la secuencia principal y
+facilita mantener los selectores de forma independiente.
+
+El reporte presenta siete capturas correspondientes a los principales puntos de
+control del flujo. El video complementa esas imágenes con una grabación continua de la
+navegación y de la confirmación final.
+
+3. HALLAZGOS – AUTOMATIZACIÓN API PETSTORE (OPCIÓN 2)
+----------------------------------------------------
+El caso API completa el ciclo de vida de una mascota mediante cuatro operaciones REST:
+
+- POST /pet: creación de una mascota con un ID generado para la ejecución y estado
+  available.
+- GET /pet/{petId}: consulta del recurso creado y validación de sus datos.
+- PUT /pet: actualización del nombre y cambio del estado a sold.
+- GET /pet/findByStatus?status=sold: búsqueda por estado y validación de que la
+  respuesta contiene el ID y los datos actualizados de la mascota creada.
+
+El ID se genera al inicio del caso y se reutiliza en las operaciones posteriores. Las
+aserciones comprueban el código HTTP y los valores funcionales del recurso: ID, nombre
+y estado. En la búsqueda por estado se identifica el registro creado dentro de la
+respuesta, ya que el servicio puede devolver otras mascotas con estado sold.
+
+En la ejecución registrada, los tiempos fueron 1.240,98 ms para POST, 106,20 ms para
+GET por ID, 104,12 ms para PUT y 257,64 ms para la búsqueda por estado. Se trata de
+mediciones observadas durante una sola ejecución y dependen de la disponibilidad y
+latencia del servicio público PetStore.
+
+4. TECNOLOGÍAS Y CRITERIOS DE SELECCIÓN
+---------------------------------------
+La actividad permite utilizar cualquier framework y presenta algunas herramientas
+como deseables. Para estos ejercicios se seleccionaron:
+
+- Python: lenguaje común para implementar los dos escenarios.
+- Pytest: ejecutor que organiza los casos, aplica las aserciones y consolida los
+  resultados de E2E y API.
+- Playwright: automatización del navegador para interactuar con SauceDemo, esperar
+  condiciones de la interfaz, tomar capturas y grabar el recorrido E2E.
+- Requests: cliente HTTP para enviar las solicitudes REST y examinar las respuestas
+  de PetStore.
+- Page Object Model: patrón que separa los selectores y acciones de cada pantalla del
+  flujo principal de compra.
+- pytest-html: generación del informe HTML con el resultado de las pruebas y sus
+  evidencias detalladas.
+- Chromium: navegador utilizado por Playwright en la ejecución E2E.
+
+Playwright cubre las interacciones de navegador requeridas y Requests permite trabajar
+de forma explícita con los métodos HTTP del ejercicio API. El uso de Python y Pytest
+mantiene ambos escenarios bajo un mismo lenguaje y una misma herramienta de ejecución.
+
+5. ORGANIZACIÓN DEL PROYECTO Y ENTREGABLES
+------------------------------------------
+- Código E2E: e2e/pages/ y e2e/tests/test_purchase_flow.py.
+- Documentación E2E: e2e/README.md.
+- Código API: api/clients/petstore_client.py y api/tests/test_pet_lifecycle.py.
+- Documentación API: api/README.md.
+- Arquitectura y descripción de módulos: DOCUMENTACION_TECNICA.md.
+- Guía de instalación y ejecución: README.txt y README.md.
+- Dependencias: requirements.txt.
+- Configuración de Pytest y fixtures: pytest.ini y conftest.py.
+- Generación de evidencias: qa_reporting.py.
+- Informe HTML: reports/reporte_ejecucion.html.
+- Capturas E2E: reports/evidencias/e2e/.
+- Evidencias de operaciones API: reports/evidencias/api/.
+- Video de ejecución E2E: reports/e2e_compra_saucedemo.webm.
+- Integración continua: Jenkinsfile.
+
+El informe HTML reúne el resultado de los dos casos y presenta el detalle de sus
+validaciones. Las capturas E2E están disponibles como imágenes individuales y también
+se visualizan dentro del informe. Las evidencias API contienen los datos de cada
+operación y las aserciones asociadas.
+
+6. ALCANCE Y LIMITACIONES
+-------------------------
+Los escenarios utilizan SauceDemo y Swagger PetStore, servicios públicos de demostración
+que requieren conexión a Internet y cuya disponibilidad o comportamiento puede variar.
+Las mediciones de tiempo API corresponden a una única ejecución y no constituyen pruebas
+de rendimiento ni un SLA.
+
+El alcance implementado corresponde a las opciones E2E 2 y API 2 seleccionadas para la
+evaluación. No incluye pruebas de seguridad, carga, compatibilidad con múltiples
+navegadores ni escenarios negativos que no forman parte de los pasos solicitados.
+
+7. EJECUCIÓN Y PROGRAMACIÓN DESDE JENKINS(Opcional, solo es una sugerencia para indicar que este proyecto puede ejecutarse rapidamente desde jenkins)
+----------------------------------------
+El proyecto incluye un Jenkinsfile declarativo para ejecutar los dos ejercicios desde
+un mismo Pipeline. El flujo contempla la preparación de un entorno virtual de Python,
+la instalación de las dependencias, la instalación de Chromium, la ejecución de Pytest
+y la publicación de resultados JUnit y del informe HTML. También archiva el video, las
+capturas, los JSON de evidencia y el paquete generado por el pipeline.
+
+La ejecución puede lanzarse manualmente desde Jenkins. También puede calendarizarse
+mediante la opción Build periodically o con la directiva cron de Pipeline. La
+programación está desactivada por defecto en el Jenkinsfile. Como ejemplo, la expresión:
+
+    H 7 * * 1-5
+
+representa una ejecución de lunes a viernes dentro de la hora 07:00, de acuerdo con la
+zona horaria configurada en el controlador Jenkins. La frecuencia y el horario son
+configurables desde Jenkins sin modificar los casos de prueba.
+
+El agente necesita Python 3, acceso a Internet y conectividad con SauceDemo y Swagger
+PetStore. En agentes Linux también se requieren las bibliotecas del sistema utilizadas
+por Chromium. Jenkins debe contar con los plugins Pipeline y JUnit para interpretar el
+archivo y publicar los resultados de pruebas.
+
+El Jenkinsfile forma parte de la solución como definición de integración continua. La
+ejecución reflejada en el informe de esta evaluación corresponde a Pytest ejecutado
+localmente; no se registra una ejecución en una instancia Jenkins.
+
+8. CONCLUSIÓN GENERAL
+---------------------
+Los dos ejercicios seleccionados cubren los pasos funcionales definidos en la actividad.
+La automatización E2E completa el proceso de compra y conserva evidencia visual de sus
+principales estados. La automatización API crea, consulta, actualiza y localiza la mascota
+por estado, verificando tanto las respuestas HTTP como los datos funcionales.
+
+La separación por responsabilidades en los Page Objects y en el cliente PetStore,
+junto con las evidencias registradas por paso, permite revisar el comportamiento de
+cada escenario y relacionar las validaciones con el código que las ejecuta. La misma
+base de pruebas se puede ejecutar desde una estación de trabajo o integrarse en Jenkins
+para ejecuciones manuales y calendarizadas.
