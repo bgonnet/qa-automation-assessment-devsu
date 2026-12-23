@@ -53,30 +53,45 @@ Playwright cubre la automatización de navegador y Requests cubre las operacione
 HTTP requeridas; ambas pruebas se ejecutan mediante Pytest.
 
 ## 3. ESTRUCTURA DEL PROYECTO
+
+```text
 qa_automation_assessment/
-  api/
-    README.md                        Explicación del módulo API
-    clients/petstore_client.py       Cliente HTTP de PetStore
-    tests/test_pet_lifecycle.py      Prueba de las cuatro operaciones API
-  e2e/
-    README.md                        Explicación del módulo E2E
-    pages/                           Page Objects del flujo de compra
-    tests/test_purchase_flow.py      Prueba E2E completa
-  reports/
-    evidencias/e2e/                  Capturas PNG por checkpoint
-    evidencias/api/                  Evidencias JSON por operación
-    reporte_ejecucion.html           Informe consolidado de Pytest
-    e2e_compra_saucedemo.webm         Video de la ejecución E2E
-  conftest.py                        Integración de evidencia con pytest-html
-  qa_reporting.py                    Funciones para registrar capturas y datos API
-  pytest.ini                         Configuración de Pytest y marcadores
-  requirements.txt                   Dependencias de Python
-  README.txt                         Estas instrucciones
-  README.md                          Versión para GitHub
-  DOCUMENTACION_TECNICA.md           Explicación detallada del código y arquitectura
-  conclusiones.txt                   Hallazgos y conclusiones
-  package_submission.py               Utilería de empaquetado integrada al pipeline Jenkins
-  Jenkinsfile                         Pipeline de ejemplo para CI y ejecución programada
+│
+├── api/
+│   ├── README.md
+│   ├── clients/
+│   │   └── petstore_client.py
+│   └── tests/
+│       └── test_pet_lifecycle.py
+│
+├── e2e/
+│   ├── README.md
+│   ├── pages/
+│   │   ├── login_page.py
+│   │   ├── inventory_page.py
+│   │   ├── cart_page.py
+│   │   └── checkout_page.py
+│   └── tests/
+│       └── test_purchase_flow.py
+│
+├── reports/
+│   ├── evidencias/
+│   │   ├── e2e/                  Capturas PNG por checkpoint
+│   │   └── api/                  Evidencias JSON por operación
+│   ├── reporte_ejecucion.html    Informe consolidado de Pytest
+│   └── e2e_compra_saucedemo.webm Video de ejecución E2E
+│
+├── conftest.py                   Integración de evidencias con pytest-html
+├── qa_reporting.py               Registro de capturas y datos API
+├── pytest.ini                    Configuración de Pytest
+├── requirements.txt              Dependencias de Python
+├── README.txt                    Instrucciones de ejecución
+├── README.md                     Documentación para GitHub
+├── DOCUMENTACION_TECNICA.md      Arquitectura y explicación del código
+├── conclusiones.txt              Hallazgos y conclusiones
+├── package_submission.py         Utilidad de empaquetado
+└── Jenkinsfile                   Pipeline de ejecución en Jenkins
+```
 
 ## 4. DOCUMENTACIÓN DEL CÓDIGO FUENTE
 Para revisar la implementación sin limitarse a las instrucciones de ejecución:
